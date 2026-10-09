@@ -2,7 +2,11 @@
   services = {
     fstrim.enable = true;
 
-    logind.settings.Login.IdleAction = "ignore";
+    logind.settings.Login = {
+      HandleLidSwitch = "lock";
+      HandleLidSwitchDocked = "lock";
+      IdleAction = "ignore";
+    };
 
     openssh = {
       enable = true;

@@ -58,7 +58,6 @@
     ../../modules/nix.nix
     ./desktop.nix
     ./hardware-configuration.nix
-    ./system.nix
     ./service.nix
     ./language.nix
   ];
