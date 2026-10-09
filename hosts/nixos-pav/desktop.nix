@@ -8,6 +8,7 @@
       systemd.target = "niri.service";
     };
     niri.enable = true;
+    steam.enable = true;
   };
 
   services.displayManager = {
