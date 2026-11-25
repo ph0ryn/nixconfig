@@ -14,6 +14,8 @@
       appdir = "/Applications";
     };
 
+    taps = [ "stablyai/orca" ];
+
     brews = [
       "duti"
       "node"
@@ -31,6 +33,7 @@
       "macpacker"
       "omniwm"
       "orbstack"
+      "stablyai/orca/orca"
       "reqable"
       "slack"
     ];
