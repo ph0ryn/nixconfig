@@ -16,10 +16,7 @@
 
     brews = [
       "duti"
-      {
-        name = "node";
-        link = false;
-      }
+      "node"
       "python@3.14"
     ];
 
