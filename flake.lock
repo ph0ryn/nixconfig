@@ -610,7 +610,8 @@
         "nix-vite-plus": "nix-vite-plus",
         "nixpkgs": "nixpkgs_2",
         "nixvim": "nixvim",
-        "vicinae": "vicinae"
+        "vicinae": "vicinae",
+        "zrs-zsh": "zrs-zsh"
       }
     },
     "soulver-cpp": {
@@ -743,6 +744,26 @@
       "original": {
         "owner": "vicinaehq",
         "repo": "vicinae",
+        "type": "github"
+      }
+    },
+    "zrs-zsh": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795699142,
+        "narHash": "sha256-nzDXVvsivcbEiyB9dAsYPaxYsq/5pVevrgvPcN/Uqe8=",
+        "owner": "ph0ryn",
+        "repo": "zrs",
+        "rev": "d889fab146e864c0e5c2028271e16d53ee0ccdeb",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ph0ryn",
+        "repo": "zrs",
         "type": "github"
       }
     }

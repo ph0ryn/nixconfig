@@ -30,6 +30,6 @@
 
   imports = [
     ./functions
-    ./zeno.nix
+    ./zrs.nix
   ];
 }

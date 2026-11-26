@@ -56,6 +56,10 @@
       url = "github:ph0ryn/gitto";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    zrs-zsh = {
+      url = "github:ph0ryn/zrs";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
@@ -77,6 +81,7 @@
       nixvim,
       nix-vite-plus,
       gitto,
+      zrs-zsh,
       ...
     }:
     let
@@ -107,6 +112,7 @@
               sharedModules = [
                 beankey.homeModules.default
                 vicinae.homeManagerModules.default
+                zrs-zsh.homeManagerModules.default
               ];
               users.${user} = import ./hosts/nix-darwin/home.nix;
             };
@@ -140,7 +146,10 @@
               useUserPackages = true;
               backupFileExtension = "hm-backup";
               extraSpecialArgs = { inherit user; };
-              sharedModules = [ beankey.homeModules.default ];
+              sharedModules = [
+                beankey.homeModules.default
+                zrs-zsh.homeManagerModules.default
+              ];
               users.${user} = import ./hosts/nixos-pav/home.nix;
             };
           }
