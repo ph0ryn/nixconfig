@@ -14,15 +14,21 @@ in
   # file when it writes settings; force = true re-links the declarative copy
   # on the next switch. If a GUI rewrite drops the comments, do not commit
   # the stripped file: diff against this repo copy and restore them.
-  xdg.configFile."omniwm/settings.toml" = {
-    source = config.lib.file.mkOutOfStoreSymlink "${repoDir}/modules/omniwm/config/settings.toml";
+  xdg.configFile."omniwm/settings.luau" = {
+    source = config.lib.file.mkOutOfStoreSymlink "${repoDir}/modules/omniwm/config/settings.luau";
     force = true;
   };
 
   # OmniShell bar overrides for the Default style. Only keys that differ from
-  # the style's own shell.toml / built-in defaults are listed.
-  xdg.configFile."omniwm/shell/shell.toml" = {
-    source = config.lib.file.mkOutOfStoreSymlink "${repoDir}/modules/omniwm/config/shell/shell.toml";
+  # the style's own shell.luau / built-in defaults are listed.
+  xdg.configFile."omniwm/shell/shell.luau" = {
+    source = config.lib.file.mkOutOfStoreSymlink "${repoDir}/modules/omniwm/config/shell/shell.luau";
+    force = true;
+  };
+
+  # Preserves the pre-migration bar palette (wallpaper.toml [dark]).
+  xdg.configFile."omniwm/shell/themes/bar.luau" = {
+    source = config.lib.file.mkOutOfStoreSymlink "${repoDir}/modules/omniwm/config/shell/themes/bar.luau";
     force = true;
   };
 }
