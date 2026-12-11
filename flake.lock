@@ -110,6 +110,26 @@
         "type": "github"
       }
     },
+    "echonet-cli": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796990993,
+        "narHash": "sha256-EiQj/MHxk/20vVPSOI87kmqeh+M12K4qSqbH9wj11/4=",
+        "owner": "ph0ryn",
+        "repo": "echonet-cli",
+        "rev": "7a5b38f9242cfb612d9134944e39bb9337415cea",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ph0ryn",
+        "repo": "echonet-cli",
+        "type": "github"
+      }
+    },
     "filetree-nix": {
       "inputs": {
         "nixpkgs": [
@@ -645,6 +665,7 @@
       "inputs": {
         "ankerscale": "ankerscale",
         "beankey": "beankey",
+        "echonet-cli": "echonet-cli",
         "filetree-nix": "filetree-nix",
         "gh-fzf-get": "gh-fzf-get",
         "gh-license": "gh-license",

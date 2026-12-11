@@ -56,6 +56,10 @@
       url = "github:ph0ryn/gitto";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    echonet-cli = {
+      url = "github:ph0ryn/echonet-cli";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     zrs-zsh = {
       url = "github:ph0ryn/zrs";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -81,6 +85,7 @@
       nixvim,
       nix-vite-plus,
       gitto,
+      echonet-cli,
       zrs-zsh,
       ...
     }:
@@ -127,6 +132,7 @@
               ankerscale.overlays.default
               nix-vite-plus.overlays.default
               gitto.overlays.default
+              echonet-cli.overlays.default
             ];
           }
         ];
