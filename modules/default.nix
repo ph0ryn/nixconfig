@@ -31,6 +31,7 @@
     openssl
 
     # tools
+    enl
     ffmpeg
     indexion
     mitmproxy

@@ -168,6 +168,7 @@
               moonbit-overlay.overlays.default
               nix-vite-plus.overlays.default
               gitto.overlays.default
+              echonet-cli.overlays.default
             ];
           }
         ];

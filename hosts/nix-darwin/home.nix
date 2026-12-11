@@ -54,7 +54,6 @@
 
   home.packages = with pkgs; [
     ankerscale
-    enl
 
     jadx
 
